@@ -1,0 +1,7 @@
+ensemble_size: 5
+hidden: [256, 256, 256]
+activation: silu
+lr: 1e-3
+batch_size: 256
+train_steps: 200000
+early_stop_patience: 5000

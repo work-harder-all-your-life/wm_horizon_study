@@ -1,0 +1,4 @@
+planner: cem
+population: 200
+iterations: 5
+elite: 20

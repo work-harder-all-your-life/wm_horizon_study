@@ -1,0 +1,12 @@
+env_id: highway-v0
+num_episodes_dataset: 300
+episode_len: 200
+cars: 20
+observation:
+  type: Kinematics
+  features: [presence, x, y, vx, vy]
+action:
+  type: ContinuousAction
+dataset_split: {train: 0.8, val: 0.1, test: 0.1}
+seeds: {wm: [0, 1, 2], env: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+H_grid: [1, 2, 3, 5, 10, 20, 50]
