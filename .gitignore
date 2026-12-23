@@ -1,7 +1,6 @@
 .venv/
 data/
 checkpoints/
-results/*.png
 tests/
 __pycache__/
 *.pt
